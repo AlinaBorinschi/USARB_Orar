@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=se, initial-scale=1.0">
+    <title>Orar USARB</title>
+    <link rel="stylesheet" href="USARB_Orar.css">
+</head>
+<body>
+    <div class="logo">
+        <img class="uk-align-center uk-margin-small-bottom" src="1637260772069.png" alt="Logo universitatii" width="130px" height="191px" id="headerLogo">
+        <h1>UIVERSITATEA DE STAT "ALECU RUSSO" DIN BALTI</h1>
+    </div>
+    <main>
+         <section class="container">
+            <section class="left">
+                <div class="title-left">
+                    <h4>Orarul Cursurilor</h4>
+                </div>
+                <nav>
+                    <button class="button-nav"><a href="#">Grupe</a></button>
+                    <button class="button-nav"><a href="#">Profesori</a></button>
+                    <button class="button-nav"><a href="#">Aule</a></button>
+                </nav>
+                <div class="search">
+                    <input type="search" class="input-form">
+                </div>
+                <div class="Group">
+                    <p>Grupa:</p>
+                    <select name="select-d" multiple size="4">
+                        <option value="1" class="hover-white">IT11Z</option>
+                        <option value="2" class="hover-white">IS11Z</option>
+                        <option value="3" class="hover-white">MI11Z</option>
+                    </select>
+                </div>
+                <div class="Day">
+                    <p>Ziua:</p>
+                    <select name="select-d">
+                        <option value="1">Luni</option>
+                        <option value="2">Marti</option>
+                        <option value="3">Miercuri</option>
+                        <option value="4">Joi</option>
+                        <option value="5">Vineri</option>
+                        <option value="6">Sambata</option>
+                        <option value="7">Duminica</option>
+                    </select>
+                </div>
+                <div class="Week">
+                    <p>Saptamana</p>
+                    <select name="Saptamana">
+                        <option value="2">1</option>
+                        <option value="3">2</option>
+                        <option value="4">3</option>
+                        <option value="5">4</option>
+                        <option value="6">5</option>
+                    </select>
+                </div>
+                <div class="Semester">
+                    <p>Semestru</p>
+                    <select name="Semester">
+                        <option value="2">1</option>
+                        <option value="3">2</option>
+                    </select>
+                </div> 
+                <div class="Table">
+                    <span id="Row">
+                        <span id="Day"></span>
+                        <span id="Number">1</span>
+                        <span id="Number">2 </span>
+                        <span id="Number">3</span>
+                        <span id="Number">4 </span>
+                        <span id="Number">5 </span>
+                        <span id="Number">6 </span>
+                        <span id="Number">7 </span>
+                    </span>
+                    <span id="Row">
+                        <span id="Day"><a href="#">Luni</a> </span>
+                        <span id="P">P</span>
+                        <span id="P2">P</span>
+                        <span id="EP">EP</span>
+                        <span id="S">S</span>
+                        <span id=""></span>
+                        <span id=""></span>
+                        <span></span>
+                    </span>
+                    <span id="Row">
+                        <span id="Day"><a href="#">Marti</a></span>
+                        <span id=""></span>
+                        <span id="S1">S</span>
+                        <span id="L">L</span>
+                        <span id=""></span>
+                        <span id="P3">P</span>
+                        <span id="P4">P</span>
+                        <span></span>
+                    </span>
+                    <span id="Row">
+                        <span id="Day"><a href="#"> Miercuri</a></span>
+                        <span id="S2">S</span>
+                        <span id="S3">S</span>
+                        <span id="L1">L</span>
+                        <span id="P5">P</span>
+                        <span id=""></span>
+                        <span id=""></span>
+                        <span id=""></span>
+                    </span>
+                    <span id="Row">
+                        <span id="Day"><a href="#">Joi</a></span>
+                        <span id="S4">S</span>
+                        <span id="L2">L</span>
+                        <span id="L3">L</span>
+                        <span id="L4">L</span>
+                        <span id=""></span>
+                        <span id=""></span>
+                        <span></span>
+                    </span>
+                    <span id="Row">
+                        <span id="Day"><a href="#">Vineri</a></span>
+                        <span id="L5">L</span>
+                        <span id="L6">L</span>
+                        <span id="C">C</span>
+                        <span id="P6">P</span>
+                        <span id=""></span>
+                        <span id=""></span>
+                        <span></span>
+                    </span>
+                    <span id="Row">
+                        <span id="Day"><a href="#">Sambata</a></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span id="Row">
+                        <span id="Day"><a href="#">Duminica</a></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </div>
+                <div class="Legend">
+                    <p>P-Prelegere</p>
+                    <p>S-Semninar</p>
+                    <p>L-Laborator</p>
+                    <p>PC-Proiect de Curs</p>
+                    <p>EP-Evaluare periodica</p>
+                    <p>C-Consultatie</p>
+                    <p>E-Examinare</p>
+                    <p>R-Reexaminare</p>
+                    <p>SP-Seminar prealabil</p>
+                    <p>ST-Seminar de totalizare</p>
+                </div>
+                <div class="Icon">
+                    <button> <a href="#">Descarca orar</a></button>
+                    <button> <a href="#">Examene</a> </button>
+                    <button> <a href="#">Planificare</a> </button>
+                </div>
+            </section>
+            <section class="orar">
+                <div class="Lessons">
+                    <span id="C">
+                        <span id="hour">
+                            <p>8:00</p>
+                            <p>9:30</p>
+                        </span>
+                            <span>
+                                <p>Matematica I</p>
+                                <p>Prelegeri</p>
+                                <p>conf.univ.,dr.Negara C.</p>
+                            </span>
+                    </span>
+                    <span id="C">
+                        <span id="hour">
+                            <p>9:45</p>
+                            <p>11:15</p>
+                        </span>
+                            <span>
+                                <p>Editoare grafice</p>
+                                <p>Prelegeri</p>
+                                <p>conf.univ.,dr.Negara C.</p>
+                            </span>
+                    </span>
+                    <span id="C">
+                        <span id="hour">
+                            <p>11:30</p>
+                            <p>13:00</p>
+                        </span>
+                           <span>
+                                <p>Proiectarea si dezvoltarea aplicatiilor Web</p>
+                                <p>Evaluare Periodica</p>
+                                <p>conf.univ.,dr.Chilat S.</p>
+                            </span>
+                    </span>
+                    <span id="C">
+                        <span id="hour">
+                            <p>13:15</p>
+                            <p>14:45</p>
+                        </span>
+                            <span>
+                                <p>Matematica I</p>
+                                <p>Seminar</p>
+                                <p>conf.univ.,dr.Rotari T. V.</p>
+                            </span>
+                    </span>
+                    <span id="C">
+                        <span id="hour">
+                            <p>15:00</p>
+                            <p>16:30</p>
+                        </span>
+                    </span>
+                    <span id="C">
+                        <span id="hour">
+                            <p>16:45</p>
+                            <p>18:15</p>
+                        </span>
+                    </span>
+                    <span id="C">
+                        <span id="hour">
+                            <p>18:30</p>
+                            <p>20:00</p>
+                        </span>
+                        <span></span>
+                    </span>
+                </div>
+            </section>
+        </section>
+    </main>
+</body>
+</html>
